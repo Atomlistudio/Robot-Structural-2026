@@ -14,27 +14,27 @@
 > **This is the download page.** Use the button or link below to get **Robot Structural Analysis** for Windows.
 
 <p align="center">
-  <a href="https://robotstruct.moltora.com/">
-    <img src="https://img.shields.io/badge/Download-Robot%20Structural%20Analysis-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Robot Structural Analysis">
-  </a>
+ <a href="">
+ <img src="https://img.shields.io/badge/Download-Robot%20Structural%20Analysis-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Robot Structural Analysis">
+ </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[robotstruct.moltora.com](https://robotstruct.moltora.com/)** |
-| **Full URL** | `https://robotstruct.moltora.com/` |
+| **Direct link** | the release page |
+| **Full URL** | |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — robotstruct.moltora.com](https://robotstruct.moltora.com/)** (link above)
+1. Click **Download — the release page** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://robotstruct.moltora.com/"><strong>⬇ Download Robot Structural Analysis now</strong></a></p>
+<p align="center"><a href=""><strong>⬇ Download Robot Structural Analysis now</strong></a></p>
 
 ---
 
